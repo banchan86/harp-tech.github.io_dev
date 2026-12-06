@@ -111,6 +111,11 @@
         "branch": "main"
       }
     },
+    "fileMetadata": {
+      "_notice": {
+        "protocol/{BinaryProtocol-8bit,SynchronizationClock,Device}.md": "A new version of the Harp standard is in development. To follow its progress, see the <a href=\"https://github.com/harp-tech/protocol\">Harp protocol repository</a>."
+      }
+    },
     "dest": "_site",
     "globalMetadataFiles": [],
     "fileMetadataFiles": [],
